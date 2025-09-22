@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basic Code 3</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+    <p>This is a basic HTML page example.</p>
+    <ul>
+        <li>HTML stands for HyperText Markup Language</li>
+        <li>HTML is used to structure web pages</li>
+        <li>This is a simple unordered list</li>
+    </ul>
+</body>
+</html>
